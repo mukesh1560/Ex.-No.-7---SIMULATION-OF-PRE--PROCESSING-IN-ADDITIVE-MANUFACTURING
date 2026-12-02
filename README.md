@@ -39,14 +39,13 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
-## Output:
-<img width="1917" height="885" alt="Screenshot 2026-12-02 133644" src="https://github.com/user-attachments/assets/f665e4cf-5d4b-473c-989d-c41450551423" />
-<img width="1917" height="866" alt="Screenshot 2026-12-02 133707" src="https://github.com/user-attachments/assets/7d77b4e6-4971-4fc8-8e05-4a7e359961c6" />
-<img width="1917" height="877" alt="Screenshot 2026-12-02 133720" src="https://github.com/user-attachments/assets/a5006fcd-be37-4cce-a3fa-4c2c67b8da32" />
+<img width="1916" height="876" alt="Screenshot 2026-12-02 135255" src="https://github.com/user-attachments/assets/92c3cf0a-7f3f-43cb-b518-d773fb1d353c" />
+<img width="1917" height="870" alt="Screenshot 2026-12-02 135248" src="https://github.com/user-attachments/assets/89aa7bf9-d8c6-428c-9a62-f9838ccd398b" />
+<img width="1911" height="856" alt="Screenshot 2026-12-02 135243" src="https://github.com/user-attachments/assets/cbf9db43-8bd6-46a2-b9a4-1a6d1dd286ee" />
+<img width="1917" height="858" alt="Screenshot 2026-12-02 135234" src="https://github.com/user-attachments/assets/d81bd688-7417-491a-b9b9-90cba66debd4" />
+<img width="1917" height="865" alt="Screenshot 2026-12-02 135228" src="https://github.com/user-attachments/assets/e793e46c-520a-48c4-adba-faa4f6fd2748" />
+<img width="1917" height="877" alt="Screenshot 2026-12-02 135222" src="https://github.com/user-attachments/assets/65e9812b-2429-4263-ae30-b866679a9496" />
 
 ### Name:Mukeshwaran T
 ### Register Number:26016869
